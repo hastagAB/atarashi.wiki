@@ -1,0 +1,28 @@
+# Continuation of Atarashi OSS
+
+## Introduction
+Atarashi scans for license statements in open source software, focusing on text statistics. Designed to work stand-alone and with FOSSology. Right now it works on the simple command line interface and separately from FOSSology. To make it more user-friendly it needs a GUI. FOSSology already has a stable GUI and advance features improved over the years. Atarashi works on *Text Statistics* and *Information Retrieval Algorithms* written purely in Python. Integrating Atarashi with FOSSology will not only make it more powerful but will also give various existing features for FOSSology to use in its User Interface. 
+Various Approximate Nearest Neighbour(ANN) algorithms can be implemented for better and fast results. Moreover, the existing algorithms available for scanning can be improved if possible to get the best results.
+
+## Project Goals
+- [x] Packaging Atarashi
+- [x] Publishing to PyPI (Currently published to TestPyPI)
+- [ ] Integrating with FOSSology using Ninka wrapper
+- [ ] Creating working UI
+- [ ] Implementing New Algorithms for Atarashi
+- [ ] Writing Tests
+- [ ] Documentation
+
+## Weekly Progress Reports
+- [Week 1: May 27 - June 2 ](https://docs.google.com/document/d/1Bq-d0r5jQRqgKiIAURk91vkj2HgLY7Xa7Gh-3VFs4Q4/edit?usp=sharing)
+
+## Work Flow
+### First Evaluation
+- [x] Studied Atarashi Structure and Workflow
+- [x] Learned to Publish a Python Package to PyPI
+- [x] Created Atarashi Package
+- [x] Published Atarashi Package to TestPyPI
+- [ ] Studying and Testing "Ninka" Wrapper (FOSSology)
+- [ ] Integrating Atarashi with FOSSology
+- [ ] Creating working UI for Atarashi
+- [ ] Discuss and Study the new Algorithms 
