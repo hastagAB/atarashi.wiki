@@ -14,7 +14,9 @@ Various Approximate Nearest Neighbour(ANN) algorithms can be implemented for bet
 - [ ] Documentation
 
 ## Weekly Progress Reports
-- [Week 1: May 27 - June 2 ](https://docs.google.com/document/d/1Bq-d0r5jQRqgKiIAURk91vkj2HgLY7Xa7Gh-3VFs4Q4/edit?usp=sharing)
+- [Week 1: May 27 - June 2 ](https://drive.google.com/open?id=1Bq-d0r5jQRqgKiIAURk91vkj2HgLY7Xa7Gh-3VFs4Q4)
+- [Week 2: June 3 - June 9 ](https://drive.google.com/open?id=1ROJ7EAvKm8F8rKloQDDkWISYZ_-9Gsq0yHvONHn-N9Y) 
+- [Week 3: June 10 - June 16 ](https://drive.google.com/open?id=1Ej31XzAdXJZRZrNvPSyehPRXwwb95rAoo4jo-z1CvGE)
 
 ## Work Flow
 ### First Evaluation
@@ -22,7 +24,7 @@ Various Approximate Nearest Neighbour(ANN) algorithms can be implemented for bet
 - [x] Learned to Publish a Python Package to PyPI
 - [x] Created Atarashi Package
 - [x] Published Atarashi Package to TestPyPI
-- [ ] Studying and Testing "Ninka" Wrapper (FOSSology)
+- [x] Studying and Testing "Ninka" Wrapper (FOSSology)
 - [ ] Integrating Atarashi with FOSSology
 - [ ] Creating working UI for Atarashi
 - [ ] Discuss and Study the new Algorithms 
