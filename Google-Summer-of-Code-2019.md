@@ -7,7 +7,7 @@ Various Approximate Nearest Neighbour(ANN) algorithms can be implemented for bet
 ## Project Goals
 - [x] Packaging Atarashi
 - [x] Publishing to PyPI (Currently published to TestPyPI)
-- [ ] Integrating with FOSSology using Ninka wrapper
+- [x] Integrating with FOSSology using Ninka wrapper
 - [ ] Creating working UI
 - [ ] Implementing New Algorithms for Atarashi
 - [ ] Writing Tests
