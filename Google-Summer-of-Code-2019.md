@@ -9,7 +9,7 @@ Various Approximate Nearest Neighbour(ANN) algorithms can be implemented for bet
 - [x] Publishing to PyPI (Currently published to TestPyPI)
 - [x] Integrating with FOSSology using Ninka wrapper
 - [ ] Creating working UI
-- [ ] Implementing New Algorithms for Atarashi
+- [ ] Implementing New Algorithm for Atarashi
 - [ ] Writing Tests
 - [ ] Documentation
 
@@ -17,7 +17,10 @@ Various Approximate Nearest Neighbour(ANN) algorithms can be implemented for bet
 - [Week 1: May 27 - June 2 ](https://drive.google.com/open?id=1Bq-d0r5jQRqgKiIAURk91vkj2HgLY7Xa7Gh-3VFs4Q4)
 - [Week 2: June 3 - June 9 ](https://drive.google.com/open?id=1ROJ7EAvKm8F8rKloQDDkWISYZ_-9Gsq0yHvONHn-N9Y) 
 - [Week 3: June 10 - June 16 ](https://drive.google.com/open?id=1Ej31XzAdXJZRZrNvPSyehPRXwwb95rAoo4jo-z1CvGE)
-- [Week 3: June 17 - June 23 ](https://drive.google.com/open?id=1gJulhAKCZqm5VCH0gPwFoUpUGUgeZKTvoTBEMvxKSJc)
+- [Week 4: June 17 - June 23 ](https://drive.google.com/open?id=1gJulhAKCZqm5VCH0gPwFoUpUGUgeZKTvoTBEMvxKSJc)
+- [Week 5: June 24 - June 30 ](https://drive.google.com/open?id=1zIi71dU7si4DdREJ04wjb6O_GmRsBCgYNanOnbnhB1A)
+- [Week 6: July 01 - July 07 ](https://drive.google.com/open?id=10zZ6473KK6l7sbZxrAN8Tr19X4nW95SQRY9zqwgTgJo)
+
 
 ## Work Flow
 ### First Evaluation
@@ -27,5 +30,9 @@ Various Approximate Nearest Neighbour(ANN) algorithms can be implemented for bet
 - [x] Published Atarashi Package to TestPyPI
 - [x] Studying and Testing "Ninka" Wrapper (FOSSology)
 - [x] Integrating Atarashi with FOSSology
+
+### Second Evaluation
 - [ ] Creating working UI for Atarashi
-- [ ] Discuss and Study the new Algorithms 
+- [ ] Discuss and Study the new Algorithm
+- [ ] Implementing New Algorithm
+- [ ] Solving any issue for the new algorithm
