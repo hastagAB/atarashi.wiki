@@ -1,7 +1,7 @@
 # Continuation of Atarashi OSS
 
 ## Introduction
-Atarashi scans for license statements in open source software, focusing on text statistics. Designed to work stand-alone and with FOSSology. Right now it works on the simple command line interface and separately from FOSSology. To make it more user-friendly it needs a GUI. FOSSology already has a stable GUI and advance features improved over the years. Atarashi works on *Text Statistics* and *Information Retrieval Algorithms* written purely in Python. Integrating Atarashi with FOSSology will not only make it more powerful but will also give various existing features for FOSSology to use in its User Interface. 
+Atarashi scans for license statements in open source software, focusing on text statistics. Designed to work stand-alone and with FOSSology. Right now it works on the simple command-line interface and separately from FOSSology. To make it more user-friendly it needs a GUI. FOSSology already has a stable GUI and advance features improved over the years. Atarashi works on *Text Statistics* and *Information Retrieval Algorithms* written purely in Python. Integrating Atarashi with FOSSology will not only make it more powerful but will also give various existing features for FOSSology to use in its User Interface. 
 Various Approximate Nearest Neighbour(ANN) algorithms can be implemented for better and fast results. Moreover, the existing algorithms available for scanning can be improved if possible to get the best results.
 
 ## Project Goals
@@ -9,6 +9,7 @@ Various Approximate Nearest Neighbour(ANN) algorithms can be implemented for bet
 - [x] Publishing to PyPI (Currently published to TestPyPI)
 - [x] Integrating with FOSSology using Ninka wrapper
 - [ ] Creating working UI
+- [x] Writing Evaluation Script for Algorithms
 - [ ] Implementing New Algorithm for Atarashi
 - [ ] Writing Tests
 - [ ] Documentation
@@ -20,6 +21,7 @@ Various Approximate Nearest Neighbour(ANN) algorithms can be implemented for bet
 - [Week 4: June 17 - June 23 ](https://drive.google.com/open?id=1gJulhAKCZqm5VCH0gPwFoUpUGUgeZKTvoTBEMvxKSJc)
 - [Week 5: June 24 - June 30 ](https://drive.google.com/open?id=1zIi71dU7si4DdREJ04wjb6O_GmRsBCgYNanOnbnhB1A)
 - [Week 6: July 01 - July 07 ](https://drive.google.com/open?id=10zZ6473KK6l7sbZxrAN8Tr19X4nW95SQRY9zqwgTgJo)
+- [Week 7: July 08 - July 14 ](https://drive.google.com/open?id=10JK1xV6uMhIULlbyhz3E9vF85ppbSuvrglKlpHHbf8A)
 
 
 ## Work Flow
@@ -33,6 +35,8 @@ Various Approximate Nearest Neighbour(ANN) algorithms can be implemented for bet
 
 ### Second Evaluation
 - [ ] Creating working UI for Atarashi
-- [ ] Discuss and Study the new Algorithm
+- [x] Discuss and Study the new Algorithm
+- [x] Finding a method to evaluate the algorithms
+- [x] Creating the Evaluation Script
 - [ ] Implementing New Algorithm
 - [ ] Solving any issue for the new algorithm
