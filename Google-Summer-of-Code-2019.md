@@ -22,6 +22,7 @@ Various Approximate Nearest Neighbour(ANN) algorithms can be implemented for bet
 - [Week 5: June 24 - June 30 ](https://drive.google.com/open?id=1zIi71dU7si4DdREJ04wjb6O_GmRsBCgYNanOnbnhB1A)
 - [Week 6: July 01 - July 07 ](https://drive.google.com/open?id=10zZ6473KK6l7sbZxrAN8Tr19X4nW95SQRY9zqwgTgJo)
 - [Week 7: July 08 - July 14 ](https://drive.google.com/open?id=10JK1xV6uMhIULlbyhz3E9vF85ppbSuvrglKlpHHbf8A)
+- [Week 8: July 15 - July 21 ](https://drive.google.com/open?id=1ewaFX8EhaoEgMfKrrX6_KEqd7UnwfGFE-waINN9k1Ok)
 
 
 ## Work Flow
@@ -34,9 +35,12 @@ Various Approximate Nearest Neighbour(ANN) algorithms can be implemented for bet
 - [x] Integrating Atarashi with FOSSology
 
 ### Second Evaluation
-- [ ] Creating working UI for Atarashi
+- [x] Creating working UI for Atarashi
 - [x] Discuss and Study the new Algorithm
 - [x] Finding a method to evaluate the algorithms
 - [x] Creating the Evaluation Script
+
+### Third Evaluation
 - [ ] Implementing New Algorithm
 - [ ] Solving any issue for the new algorithm
+- [ ] Documentation
