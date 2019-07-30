@@ -23,6 +23,7 @@ Various Approximate Nearest Neighbour(ANN) algorithms can be implemented for bet
 - [Week 6: July 01 - July 07 ](https://drive.google.com/open?id=10zZ6473KK6l7sbZxrAN8Tr19X4nW95SQRY9zqwgTgJo)
 - [Week 7: July 08 - July 14 ](https://drive.google.com/open?id=10JK1xV6uMhIULlbyhz3E9vF85ppbSuvrglKlpHHbf8A)
 - [Week 8: July 15 - July 21 ](https://drive.google.com/open?id=1ewaFX8EhaoEgMfKrrX6_KEqd7UnwfGFE-waINN9k1Ok)
+- [Week 9: July 22 - July 28 ](https://drive.google.com/open?id=1MBVOnOuhW-g7ATI0EOfczIIKlOAq0o-igQ98c4CQ41E)
 
 
 ## Work Flow
