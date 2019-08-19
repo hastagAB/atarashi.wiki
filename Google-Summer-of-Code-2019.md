@@ -1,8 +1,11 @@
 # Continuation of Atarashi OSS
 
 ## Introduction
-Atarashi scans for license statements in open source software, focusing on text statistics. Designed to work stand-alone and with FOSSology. Right now it works on the simple command-line interface and separately from FOSSology. To make it more user-friendly it needs a GUI. FOSSology already has a stable GUI and advance features improved over the years. Atarashi works on *Text Statistics* and *Information Retrieval Algorithms* written purely in Python. Integrating Atarashi with FOSSology will not only make it more powerful but will also give various existing features for FOSSology to use in its User Interface. 
-Various Approximate Nearest Neighbour(ANN) algorithms can be implemented for better and fast results. Moreover, the existing algorithms available for scanning can be improved if possible to get the best results.
+Atarashi scans for license statements in open source software, focusing on text statistics. Designed to work stand-alone and with FOSSology. Right now it works on the simple command-line interface and separately from FOSSology. 
+To make it more user-friendly it needs a GUI. FOSSology already has a stable GUI and advance features improved over the years. 
+Atarashi works on *Text Statistics* and *Information Retrieval Algorithms* written purely in Python. Integrating Atarashi with FOSSology will not only make it more powerful but will also give various existing features for FOSSology to use in its User Interface. 
+A *standardized algorithm evaluator* is needed for the existing and upcoming license scanning algorithms to validate its accuracy and reliability.
+A *Machine Learning Model & Algorithm* needs to be established so that it can be improved in the future. This will give us the most accurate and best results and will make Atarashi more powerful & faster than ever.
 
 ## Project Goals
 - [x] Packaging Atarashi
@@ -10,9 +13,9 @@ Various Approximate Nearest Neighbour(ANN) algorithms can be implemented for bet
 - [x] Integrating with FOSSology using Ninka wrapper
 - [x] Creating working UI
 - [x] Writing Evaluation Script for Algorithms
-- [ ] Implementing New Algorithm for Atarashi
-- [ ] Writing Tests
-- [ ] Documentation
+- [x] Implementing New Algorithm for Atarashi [Semantic Text Similarity]
+- [x] Writing Tests & Fixing Bugs
+- [x] Documentation
 
 ## Weekly Progress Reports
 - [Week 1: May 27 - June 2 ](https://drive.google.com/open?id=1Bq-d0r5jQRqgKiIAURk91vkj2HgLY7Xa7Gh-3VFs4Q4)
@@ -25,7 +28,8 @@ Various Approximate Nearest Neighbour(ANN) algorithms can be implemented for bet
 - [Week 8: July 15 - July 21 ](https://drive.google.com/open?id=1ewaFX8EhaoEgMfKrrX6_KEqd7UnwfGFE-waINN9k1Ok)
 - [Week 9: July 22 - July 28 ](https://drive.google.com/open?id=1MBVOnOuhW-g7ATI0EOfczIIKlOAq0o-igQ98c4CQ41E)
 - [Week 10: July 29 - August 04 ](https://drive.google.com/open?id=1xGpQrH0FwoRlS-nC9OrHprLtrhcL9ozU822PAs8Rgow)
-- [Week 11: August 05 - August 11 ](https://docs.google.com/document/d/18et3FvB8Fjplz09kBDNzbOaPvmZNCqoQhgBFjtxIqvM/edit)
+- [Week 11: August 05 - August 11](https://drive.google.com/open?id=18et3FvB8Fjplz09kBDNzbOaPvmZNCqoQhgBFjtxIqvM)
+- [Week 12: August 12 - August 18](https://drive.google.com/open?id=1EFP5GxtjSMef8dOMqg4AhhtjlTmQEVJ76hQFBEb7g34)
 
 
 ## Work Flow
@@ -46,6 +50,9 @@ Various Approximate Nearest Neighbour(ANN) algorithms can be implemented for bet
 ### Third Evaluation
 - [x] Finding Dataset for New Algorithm
 - [x] Training the model
-- [ ] Implementing the new algorithm on the trained model
-- [ ] Solving any issue for the new algorithm
-- [ ] Documentation
+- [x] Implementing the new algorithm on the trained model
+- [x] Solving any issue for the new algorithm
+- [x] Fixing bugs
+- [x] Documentation
+
+>  **Successfully completed Google Summer of Code 2019 for FOSSology**
