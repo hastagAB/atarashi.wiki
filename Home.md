@@ -1,1 +1,64 @@
-Welcome to the atarashi wiki!
+## Welcome to Atarashi’s documentation!
+Atarashi is an exploratory project aimed at researching and Implementing the best license scanning agent that can later be integrated with FOSSology.
+
+> [Explore FOSSology](https://github.com/fossology/fossology)
+
+Atarashi scans for license statements in open-source software.
+
+
+
+**What is an open-source license?**
+
+Open source is the free distribution of source code available for redistribution and modification as per the restrictions provided by the source code’s original author. Unlike other software and programs, FOSS has different definitions. The source code is freely available on the open-source platforms and makes it prone to the ill use of a person’s original work.
+
+Read more about open source: https://opensource.org/ 
+
+Here the OSS license comes into play. It restricts the usage, distribution, and modification of the author’s work according to his will. There are licenses that are specially designed to deal with these kinds of works known as Open Source Licenses.
+
+Atarashi follows a non-rule based approach and works standalone as a command-line license scanner and can be integrated with the FOSSology’s original software.
+
+> Atarashi advantage is an improved precision which provides an easier way to add new license text and reference. Currently, it implements multiple text statistics and information retrieval algorithms.
+
+***
+
+
+**New to FOSSology and open source licensing?**
+
+We’ve compiled a list of helpful resources to get you started.
+
+Please visit https://github.com/fossology/fossology/wiki/New-at-FOSSology%2C-You-Could-... 
+
+***
+
+**Want to Know more about our Agents**
+* Have a look at [Our Agents: Briefly Explained](https://github.com/hastagAB/atarashi/wiki/Our-Agents:-Briefly-Explained)
+
+***
+
+### User Documentation:
+* [Contacts, Informations and Discussion Forums](https://github.com/hastagAB/atarashi/wiki/Contact-and-Info)
+* [Atarashi Installation Guide](https://github.com/hastagAB/atarashi/wiki/Atarashi-Installation-Guide)
+* [Usage Guide](https://github.com/hastagAB/atarashi/wiki/Usage-Guide)
+
+### Developer Documentation: 
+* [Generate Documentation](https://github.com/hastagAB/atarashi/wiki/Generate-Documentation)
+* [Contribute to Atarashi](https://github.com/hastagAB/atarashi/wiki/Contribute-to-Atarashi)
+* [Reporting Bugs](https://github.com/fossology/atarashi/blob/master/CONTRIBUTING.md#reporting-bugs)
+* [Coding Style](https://www.python.org/dev/peps/pep-0008/)
+* [Git Commit Conventions we follow](https://github.com/fossology/atarashi/blob/master/CONTRIBUTING.md#git-commit-conventions)
+* [Evaluate Agent](https://github.com/hastagAB/atarashi/wiki/Evaluate-Agent)
+
+
+###  Meta Information
+
+* [About](https://fossology.github.io/atarashi/)
+* [Release Notes](https://github.com/fossology/atarashi/releases)
+* [License](https://github.com/fossology/atarashi/blob/master/LICENSE)
+
+> Atarashi is licensed under the GNU General Public License v2.0
+ 
+
+### Acknowledgement
+The references and documentation style is taken directly from [FOSSology’s wiki](https://github.com/fossology/fossology/wiki)
+
+I thank all the developers, contributors and maintainers of FOSSology as well as Atarashi for their valuable contribution to the project. 
