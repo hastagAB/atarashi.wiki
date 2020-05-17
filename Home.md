@@ -38,6 +38,8 @@ Please visit https://github.com/fossology/fossology/wiki/New-at-FOSSology%2C-You
 ### User Documentation:
 * [Contacts, Informations and Discussion Forums](https://github.com/hastagAB/atarashi/wiki/Contact-and-Info)
 * [Atarashi Installation Guide](https://github.com/hastagAB/atarashi/wiki/Atarashi-Installation-Guide)
+* [Install Using pip](https://github.com/hastagAB/atarashi/wiki/Atarashi-Installation-Guide#1-install-atarashi-using-pip)
+* [Install Using Source](https://github.com/hastagAB/atarashi/wiki/Atarashi-Installation-Guide#2-install-atarashi-using-source)
 * [Usage Guide](https://github.com/hastagAB/atarashi/wiki/Usage-Guide)
 
 ### Developer Documentation: 
