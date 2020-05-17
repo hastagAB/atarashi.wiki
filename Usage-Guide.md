@@ -62,3 +62,9 @@ To use our command-line tool for scanning licenses we have few set of example us
 > Since docker can not access host fs directly, we mount a volume from the directory containing the files to scan to /project in the container. Simply pass the options and path to the file relative to the mounted path.
 
 ***
+### Test
+
+* Run imtihaan (meaning Exam in Hindi) with the name of the Agent.
+
+eg. `python atarashi/imtihaan.py /path/to/processedList.csv <DLD|tfidf|Ngram> <testfile>`
+> See python atarashi/imtihaan.py --help for more
