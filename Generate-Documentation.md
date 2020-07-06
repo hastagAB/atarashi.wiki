@@ -27,14 +27,17 @@ We use sphinx for generating documentation from docstrings of our python code. O
 
 4. Setup the conf.py and include README.md
 
-* Enable the following lines and change the insert path:
+* Enable the following lines and change the insert path in conf.py
+Open source/conf.py and uncomment these lines:
 ```
 import os
 import sys
 sys.path.insert(0, os.path.abspath('../'))
 ```
+The path should point to the root directory of the project.
 
-* Enable `m2r` to insert `.md` files in Sphinx documentation:
+* Enable `m2r` to insert `.md` files in Sphinx documentation
+In your conf.py, add the following lines:
 ```
 [...]
 extensions = [
@@ -44,6 +47,7 @@ extensions = [
 [...]
 source_suffix = ['.rst', '.md']
 ```
+When m2r extension is enabled on sphinx and .md file is loaded, m2r converts to rst and pass to sphinx, not making new .rst file.
 
 * Include README.md by editing index.rst
 ```
