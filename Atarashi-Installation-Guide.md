@@ -1,5 +1,5 @@
 You need to install Atarashi on your own system to try and test it out.
-I recommend you to set up a separate Python virtual environment for the same.
+We recommend you to set up a separate Python virtual environment for the same.
 > If you don't know how to set up a Python Virtual environment, please check out [Setting up a Python Virtual Environment](https://github.com/hastagAB/atarashi/wiki/Contribute-to-Atarashi#1-setting-up-a-python-virtual-environment)
 
 ***
@@ -49,15 +49,17 @@ You can Install Atarashi in two ways:
 3. licenses/processedList.csv
 > These files will be placed to their appropriate places by the install script.
 
-* Installing just dependencies
+
+### Installing dependencies
+If you just want to install the required dependencies on your system, run the following command:
 
     `pip install -r requirements.txt`
 
-* Build the package (optional)
+### Build the package (optional)
 
     `$ python3 setup.py build`
 
-* Check if Atarashi is installed correctly or get help, Run:
+### Check if Atarashi is installed correctly or to get help
 
     `atarashi -h` or `atarashi --help`
 
