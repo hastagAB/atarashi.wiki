@@ -27,8 +27,9 @@ We use sphinx for generating documentation from docstrings of our python code. O
 
 4. Setup the conf.py and include README.md
 
-* Enable the following lines and change the insert path in conf.py
-Open source/conf.py and uncomment these lines:
+* Enable the following lines and change the insert path in `conf.py`
+
+Open `source/conf.py` and uncomment these lines:
 ```
 import os
 import sys
@@ -37,7 +38,8 @@ sys.path.insert(0, os.path.abspath('../'))
 The path should point to the root directory of the project.
 
 * Enable `m2r` to insert `.md` files in Sphinx documentation
-In your conf.py, add the following lines:
+
+In your `conf.py` file, add the following lines:
 ```
 [...]
 extensions = [
