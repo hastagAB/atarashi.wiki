@@ -1,13 +1,23 @@
 ## Welcome to Atarashi’s documentation!
+## Atarashi ~ 新しい （あたらしい）
 Atarashi is an exploratory project aimed at researching and Implementing the best license scanning agent that can later be integrated with FOSSology.
 
 > [Explore FOSSology](https://github.com/fossology/fossology)
 
 Atarashi scans for license statements in open-source software.
 
+## Goal
+
+The main goal is to detect one or more license file(s) in a text file/source file. For this, a collection of license text files exists. The idea of detection is to actually determine the particular licensing of a file(which license it belongs to) rather than computing the number of licenses used.
+
+Therefore, we have a text file `f` and a set of licenses `L`, containing license texts `l_i`. (Obviously markdown cannot do subscript/index notation at normal letters.
+
+In order to determine license relevant texts and also particular licenses, there will be:
+- A collection of all words W found in A l_i e L (allquantor ... element of)
+- A collection of all words V used on normal English language, taken from some data material from the Internet
 
 
-**What is an open-source license?**
+## **What is an open-source license?**
 
 Open source is the free distribution of source code available for redistribution and modification as per the restrictions provided by the source code’s original author. Unlike other software and programs, FOSS has different definitions. The source code is freely available on the open-source platforms and makes it prone to the ill use of a person’s original work.
 
@@ -18,8 +28,6 @@ Here the OSS license comes into play. It restricts the usage, distribution, and 
 Atarashi follows a non-rule based approach and works standalone as a command-line license scanner and can be integrated with the FOSSology’s original software.
 
 > Atarashi advantage is an improved precision which provides an easier way to add new license text and reference. Currently, it implements multiple text statistics and information retrieval algorithms.
-
-***
 
 
 **New to FOSSology and open source licensing?**
