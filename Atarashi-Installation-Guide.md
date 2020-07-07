@@ -10,15 +10,21 @@ You can Install Atarashi in two ways:
 
 * Update pip to the latest stable version
 
-    `pip install --upgrade pip`
+```sh
+pip install --upgrade pip
+```
 
 * Install third-party code comment dependency for Atarashi
 
-    `pip install code_comment@git+https://github.com/amanjain97/code_comment@master#egg=code_comment`
+```sh
+pip install code_comment@git+https://github.com/amanjain97/code_comment@master#egg=code_comment
+```
 
 * Install Atarashi
 
-    `pip install atarashi`
+```sh
+pip install atarashi
+```
 
 ***
 
@@ -28,19 +34,27 @@ You can Install Atarashi in two ways:
 * Fork the repo
 * Clone on your local system
 
-    `git clone https://github.com/fossology/atarashi.git `
+```sh
+git clone https://github.com/fossology/atarashi.git 
+```
 
 * Change directory
 
-    `cd atarashi/`
+```sh
+cd atarashi/
+```
 
 * Install third-party code comment dependency for Atarashi
 
-    `pip install code_comment@git+https://github.com/amanjain97/code_comment@master#egg=code_comment`
+```sh
+pip install code_comment@git+https://github.com/amanjain97/code_comment@master#egg=code_comment
+```
 
 * Install the package
 
-    `pip install .`
+```sh
+pip install .
+```
 > This will download all dependencies required and trigger build as well. 
 
 * The build will generate 3 new files in your current directory
@@ -53,15 +67,19 @@ You can Install Atarashi in two ways:
 ### Installing dependencies
 If you just want to install the required dependencies on your system, run the following command:
 
-    `pip install -r requirements.txt`
+```sh
+pip install -r requirements.txt
+```
 
 ### Build the package (optional)
 
-    `$ python3 setup.py build`
+```sh
+$ python3 setup.py build
+```
 
 ### Check if Atarashi is installed correctly or to get help
 
-    `atarashi -h` or `atarashi --help`
+`atarashi -h` or `atarashi --help`
 
 ***
 
