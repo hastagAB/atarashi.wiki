@@ -7,7 +7,7 @@ You can contribute to Atarashi by:
 4. Suggest us some new agent for license scanning
 5. Want to discuss something else: Reach out to us @ [Slack](https://fossology.slack.com/)
 
-We have a few set of [contribution guidelines](https://github.com/fossology/atarashi/blob/master/CONTRIBUTING.md ) that makes our project well organized. I highly recommend following our [contribution guidelines](https://github.com/fossology/atarashi/blob/master/CONTRIBUTING.md ) to support us. 
+We have a few set of [contribution guidelines](https://github.com/fossology/atarashi/blob/master/CONTRIBUTING.md ) that makes our project well organized. We highly recommend following our [contribution guidelines](https://github.com/fossology/atarashi/blob/master/CONTRIBUTING.md ) to support us. 
 
 **Not Familiar with Git?**
 
@@ -17,8 +17,9 @@ We have a few set of [contribution guidelines](https://github.com/fossology/atar
 
 
 ### 1. Setting up a python virtual environment
-* venv (for Python 3) and virtualenv (for Python 2) allow you to manage separate package installations for different projects. 
-* To create a virtual environment, go to your project’s directory and run venv. If you are using Python 2, replace venv with virtualenv in the below commands.
+
+* venv allows you to manage separate package installations for different projects. 
+* To create a virtual environment, go to your project’s directory and run venv. 
 
 * On macOS and Linux:
 
