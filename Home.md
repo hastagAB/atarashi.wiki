@@ -1,5 +1,5 @@
-## Welcome to Atarashi’s documentation!
-## Atarashi ~ 新しい （あたらしい）
+<h2 align="center"> Welcome to Atarashi’s documentation! </h2>
+<h2 align="center"> Atarashi ~ 新しい （あたらしい）</h2>
 Atarashi is an exploratory project aimed at researching and Implementing the best license scanning agent that can later be integrated with FOSSology.
 
 > [Explore FOSSology](https://github.com/fossology/fossology)
