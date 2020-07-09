@@ -8,7 +8,7 @@ Atarashi scans for license statements in open-source software.
 
 ## Goal
 
-The main goal is to detect one or more license file(s) in a text file/source file. For this, a collection of license text files exists. The idea of detection is to actually determine the particular licensing of a file(which license it belongs to) rather than computing the number of licenses used.
+The main goal is to detect one or more license/s in a `text-file/source-file`.  For this, we consider a collection of all the available license text files. The idea of detection is to actually determine the particular licensing of a file(which license it belongs to) rather than computing the number of licenses used.
 
 Therefore, we have a text file `f` and a set of licenses `L`, containing license texts `l_i`. (Obviously markdown cannot do subscript/index notation at normal letters.
 
@@ -46,13 +46,18 @@ Please visit https://github.com/fossology/fossology/wiki/New-at-FOSSology%2C-You
 ### User Documentation:
 * [Contacts, Informations and Discussion Forums](https://github.com/hastagAB/atarashi/wiki/Contact-and-Info)
 * [Atarashi Installation Guide](https://github.com/hastagAB/atarashi/wiki/Atarashi-Installation-Guide)
-* [Install Using pip](https://github.com/hastagAB/atarashi/wiki/Atarashi-Installation-Guide#1-install-atarashi-using-pip)
-* [Install Using Source](https://github.com/hastagAB/atarashi/wiki/Atarashi-Installation-Guide#2-install-atarashi-using-source)
+    * [Install Using pip](https://github.com/hastagAB/atarashi/wiki/Atarashi-Installation-Guide#1-install-atarashi-using-pip)
+    * [Install Using Source](https://github.com/hastagAB/atarashi/wiki/Atarashi-Installation-Guide#2-install-atarashi-using-source)
 * [Usage Guide](https://github.com/hastagAB/atarashi/wiki/Usage-Guide)
+    * [Example Usage](https://github.com/hastagAB/atarashi/wiki/Usage-Guide#example-usage)
+    * [Running Docker Image](https://github.com/hastagAB/atarashi/wiki/Usage-Guide#running-docker-image)
+    * [Test](https://github.com/hastagAB/atarashi/wiki/Usage-Guide#test)
 
 ### Developer Documentation: 
 * [Generate Documentation](https://github.com/hastagAB/atarashi/wiki/Generate-Documentation)
 * [Contribute to Atarashi](https://github.com/hastagAB/atarashi/wiki/Contribute-to-Atarashi)
+    * [Contributing Guidelines](https://github.com/fossology/atarashi/blob/master/CONTRIBUTING.md)
+    * [Python Virtual Environment](https://github.com/hastagAB/atarashi/wiki/Contribute-to-Atarashi#1-setting-up-a-python-virtual-environment)
 * [Reporting Bugs](https://github.com/fossology/atarashi/blob/master/CONTRIBUTING.md#reporting-bugs)
 * [Coding Style](https://www.python.org/dev/peps/pep-0008/)
 * [Git Commit Conventions we follow](https://github.com/fossology/atarashi/blob/master/CONTRIBUTING.md#git-commit-conventions)
