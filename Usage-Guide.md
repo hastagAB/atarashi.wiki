@@ -1,3 +1,5 @@
+### Example Usage
+
 To use our command-line tool for scanning licenses we have few set of example usage to get you started. 
 
 * Running DLD agent
